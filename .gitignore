@@ -1,0 +1,4 @@
+.env
+*.secret
+secret.txt
+__pycache__/
